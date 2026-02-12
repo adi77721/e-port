@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack E-Port | Programs</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="topbar back">
+      <a class="back-btn" href="index.html">←</a>
+      <h1>Programs</h1>
+    </header>
+
+    <main class="content">
+      <div class="chip-row" data-category-tabs>
+        <button class="chip active" data-target="beginner">Beginner</button>
+        <button class="chip" data-target="strength">Strength</button>
+        <button class="chip" data-target="cardio">Cardio</button>
+      </div>
+
+      <section class="programs" data-panel="beginner">
+        <article class="program-card"><div><h3>Full Body Blast</h3><p>Foundational movements and light resistance.</p></div><span>💪</span></article>
+        <article class="program-card"><div><h3>Yoga Flow</h3><p>Mobility and controlled breathing.</p></div><span>🧘</span></article>
+        <article class="program-card"><div><h3>Ab Challenge</h3><p>Core stamina and stability training.</p></div><span>🏅</span></article>
+      </section>
+
+      <section class="programs hidden" data-panel="strength">
+        <article class="program-card"><div><h3>Power Build</h3><p>Progressive overload upper/lower split.</p></div><span>🏋️</span></article>
+        <article class="program-card"><div><h3>Leg Day Plus</h3><p>Strength-focused lower body sessions.</p></div><span>🦵</span></article>
+      </section>
+
+      <section class="programs hidden" data-panel="cardio">
+        <article class="program-card"><div><h3>HIIT Start</h3><p>Intervals built for short, intense rounds.</p></div><span>⏱️</span></article>
+        <article class="program-card"><div><h3>Endurance Run</h3><p>Steady-state pacing and heart training.</p></div><span>🏃</span></article>
+      </section>
+
+      <button class="btn wide">View More</button>
+    </main>
+
+    <nav class="tabbar">
+      <a href="index.html">Home</a>
+      <a href="workout.html">Workouts</a>
+      <a class="active" href="programs.html">Programs</a>
+      <a href="progress.html">Progress</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+</body>
+</html>
