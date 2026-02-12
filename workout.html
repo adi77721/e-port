@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack E-Port | Workout</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="topbar back">
+      <a class="back-btn" href="index.html">←</a>
+      <h1>Today's Workout</h1>
+    </header>
+
+    <main class="content">
+      <div class="chip-row" data-category-tabs>
+        <button class="chip active" data-target="beginner">Beginner</button>
+        <button class="chip" data-target="strength">Strength</button>
+        <button class="chip" data-target="cardio">Cardio</button>
+      </div>
+
+      <section class="list-card" data-panel="beginner">
+        <ol>
+          <li>Warm-Up</li>
+          <li>Push-Ups</li>
+          <li>Squats</li>
+          <li>Cool Down</li>
+        </ol>
+      </section>
+      <section class="list-card hidden" data-panel="strength">
+        <ol>
+          <li>Band Activation</li>
+          <li>Dumbbell Rows</li>
+          <li>Deadlifts</li>
+          <li>Stretch</li>
+        </ol>
+      </section>
+      <section class="list-card hidden" data-panel="cardio">
+        <ol>
+          <li>Light Jog</li>
+          <li>Jumping Jacks</li>
+          <li>Mountain Climbers</li>
+          <li>Breathing Cooldown</li>
+        </ol>
+      </section>
+
+      <div class="button-row">
+        <button class="btn primary">Start</button>
+        <button class="btn">Next Exercise</button>
+      </div>
+    </main>
+
+    <nav class="tabbar">
+      <a href="index.html">Home</a>
+      <a class="active" href="workout.html">Workouts</a>
+      <a href="programs.html">Programs</a>
+      <a href="progress.html">Progress</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+</body>
+</html>
